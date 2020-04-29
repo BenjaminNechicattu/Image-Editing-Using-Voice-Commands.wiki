@@ -1,2 +1,0 @@
-### Intended audience 
-    This software concentrates on people who are involved in image editing. _Professionals, freelancers, tutors, students_ and even people who love to make images better and look good. Moreover, it especially _concerns people who are differently-abled_ _who are involved in image editing, with good craftsmanship,_ may be physically challenged
